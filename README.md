@@ -2,7 +2,7 @@
 
 Repositório de replicação do *working paper* **"DOMINÂNCIA FISCAL E RESILIÊNCIA MONETÁRIA: o Efeito Blanchard no Brasil e no Chile (2019-2025)"**, de autoria de **Ezequias Silva Oliveira**.
 
-📄 **Working Paper (PDF / DOI):** [Insira aqui o link do Zenodo após publicar]
+📄 **Working Paper (PDF / DOI):** (https://doi.org/10.5281/zenodo.24698432)
 
 ---
 
